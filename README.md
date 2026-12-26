@@ -115,6 +115,20 @@ The trained model and preprocessing object were saved using Joblib for reuse in 
 - Real-time booking cancellation prediction.
 - User-friendly interface.
 
+## 📸 Application Screenshots
+
+### 1. Home Page
+
+![Home Page](screenshots/home-page.png.png)
+
+### 2. Booking Input Form
+
+![Booking Input](screenshots/booking-input.png.png)
+
+### 3. Prediction Result
+
+![Prediction Result](screenshots/prediction-result.png.png)
+
 ## 📁 Project Structure
 
 ```text

@@ -1,38 +1,124 @@
-# Hotel Booking Cancellation Prediction
+# 🏨 Hotel Booking Cancellation Prediction
 
-## Project Overview
+A Machine Learning project that predicts whether a hotel booking is likely to be cancelled based on customer and booking details.
 
-This project uses Machine Learning to predict whether a hotel booking will be cancelled or not.
+This project includes data analysis, data preprocessing, machine learning model training, and an interactive web application developed using Streamlit.
 
-The model analyzes booking details such as lead time, hotel type, customer type, deposit type and previous booking information to predict cancellation.
+## 🚀 Live Demo
 
-## Problem Statement
+**Try the deployed application here:**
 
-To build a Machine Learning classification model that predicts hotel booking cancellations based on customer and booking details.
+[**Hotel Booking Cancellation Predictor – Open App**](https://hotel-booking-cancellation-predictor-lavanya.streamlit.app/)
 
-## Technologies Used
+## 📌 Project Overview
 
-- Python 3.12.10
-- NumPy
-- Pandas
-- Matplotlib
-- Seaborn
-- Scikit-learn
-- Streamlit
-- Joblib
-- Jupyter Notebook
+Hotel booking cancellations can affect hotel revenue, room availability, and business planning.
 
-## Machine Learning Models
+This project uses historical hotel booking data to build a Machine Learning classification model that predicts the likelihood of booking cancellation.
 
-- Logistic Regression
-- Random Forest Classifier
+Users can enter booking details through an interactive web application and receive a cancellation prediction.
+
+## 🎯 Problem Statement
+
+To develop a Machine Learning classification model that predicts whether a hotel booking will be cancelled or not based on customer information and booking-related features.
+
+## 🎯 Project Objectives
+
+- Analyze historical hotel booking data.
+- Identify patterns and factors associated with booking cancellations.
+- Clean and preprocess the dataset.
+- Perform Exploratory Data Analysis (EDA).
+- Train and evaluate Machine Learning classification models.
+- Select the best-performing model.
+- Develop an interactive prediction application.
+- Deploy the application using Streamlit Community Cloud.
+
+## 📊 Dataset Information
+
+- **Dataset:** Hotel Booking Dataset
+- **Source:** Kaggle
+- **Target Variable:** `is_canceled`
+- **Final Dataset Shape:** 87,389 rows × 31 columns
+- **Non-cancelled bookings:** 72.51%
+- **Cancelled bookings:** 27.49%
+
+The target variable represents the booking cancellation status:
+
+- `0` – Not Cancelled
+- `1` – Cancelled
+
+## 🔍 Exploratory Data Analysis (EDA)
+
+The following analysis was performed:
+
+- Dataset structure and statistical summary.
+- Missing value analysis.
+- Duplicate record identification and removal.
+- Booking cancellation distribution.
+- Numerical and categorical feature analysis.
+- Data visualization using Matplotlib and Seaborn.
+
+## ⚙️ Data Preprocessing
+
+The following preprocessing steps were performed:
+
+- Handling missing values.
+- Removing duplicate records.
+- Separating input features and target variable.
+- Encoding categorical variables.
+- Scaling numerical features.
+- Splitting the dataset into training and testing sets.
+
+**Dataset after preprocessing:**
+
+- **Training data:** 69,911 records
+- **Testing data:** 17,478 records
+- **Features after encoding:** 248
+
+## 🤖 Machine Learning Models
+
+The following classification algorithms were implemented:
+
+1. Logistic Regression
+2. Random Forest Classifier
 
 **Final Selected Model:** Random Forest Classifier
 
-## Project Structure
+The trained model and preprocessing object were saved using Joblib for reuse in the Streamlit application.
+
+**Saved Model Files:**
+
+- `hotel_cancellation_model.pkl`
+- `hotel_preprocessor.pkl`
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python 3.12.10 | Programming language |
+| NumPy | Numerical operations |
+| Pandas | Data manipulation and analysis |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualization |
+| Scikit-learn | Machine Learning and preprocessing |
+| Joblib | Model serialization |
+| Streamlit | Web application development |
+| Jupyter Notebook | Model development and analysis |
+
+## 🌐 Application Features
+
+- Interactive hotel booking input form.
+- Hotel type selection.
+- Booking and arrival details.
+- Guest and stay information.
+- Additional booking-related details.
+- Real-time booking cancellation prediction.
+- User-friendly interface.
+
+## 📁 Project Structure
 
 ```text
-Hotel_Booking_cancellation/
+Hotel-Booking-Cancellation-Prediction/
 │
 ├── data/
 │   └── hotel_bookings.csv
@@ -44,21 +130,22 @@ Hotel_Booking_cancellation/
 ├── hotel_cancellation_model.pkl
 ├── hotel_preprocessor.pkl
 ├── requirements.txt
-└── README.md
+├── README.md
+└── .gitignore
 ```
 
-## How to Run the Project
+## 💻 How to Run the Project Locally
 
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/LavanyaPodalakuru/Hotel-Booking-Cancellation-Prediction.git
 ```
 
-### 2. Open the Project Folder
+### 2. Navigate to the Project Folder
 
 ```bash
-cd Hotel_Booking_cancellation
+cd Hotel-Booking-Cancellation-Prediction
 ```
 
 ### 3. Create a Virtual Environment
@@ -67,15 +154,15 @@ cd Hotel_Booking_cancellation
 python -m venv venv
 ```
 
-### 4. Activate the Environment
+### 4. Activate the Virtual Environment
 
-Windows:
+For Windows:
 
 ```bash
 venv\Scripts\activate
 ```
 
-### 5. Install Required Libraries
+### 5. Install Required Dependencies
 
 ```bash
 pip install -r requirements.txt
@@ -87,15 +174,24 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## Output
+The application will open in your default web browser.
 
-The application accepts hotel booking details and predicts whether the booking is likely to be cancelled or not.
+## 📈 Future Improvements
 
-## Project Type
+- Experiment with additional Machine Learning algorithms.
+- Improve model performance through hyperparameter tuning.
+- Add more interactive data visualizations.
+- Enhance prediction explanations.
+- Improve the user interface.
+- Explore additional features for better prediction performance.
 
-Machine Learning – Binary Classification
+## 👩‍💻 Developed By
 
-**Target Variable:** `is_canceled`
+**Podalakuru Lavanya**
 
-- 0 – Not Cancelled
-- 1 – Cancelled
+B.Tech – Computer Science and Engineering (AI & ML)
+
+## 🔗 Project Links
+
+- **GitHub Repository:** [View Source Code](https://github.com/LavanyaPodalakuru/Hotel-Booking-Cancellation-Prediction)
+- **Live Application:** [Try the Prediction App](https://hotel-booking-cancellation-predictor-lavanya.streamlit.app/)
